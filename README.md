@@ -280,24 +280,6 @@ CORS_ORIGINS=https://yourdomain.com
 
 ---
 
-## 📞 Support
-
-- **Questions?** See [README_DEPLOYMENT.md](./README_DEPLOYMENT.md)
-- **Setup issues?** See [INTEGRATION_GUIDE.md](./INTEGRATION_GUIDE.md)
-- **Deployment help?** See [PRODUCTION_BUILD_GUIDE.md](./PRODUCTION_BUILD_GUIDE.md)
-
----
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing`)
-5. Open a Pull Request
-
----
-
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) file for details.
@@ -311,6 +293,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 All systems tested and verified working. Ready to deploy.
 
 ---
-
-**Built with ❤️ for business visibility**
 
